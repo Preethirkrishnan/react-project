@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+.sidemenu-scroll {
+  background: #e7e7e7;
+  width: 260px;
+  border-radius: 20px;
+  height: calc(100vh - 80px);
+}
+
+.workspace-wrapper{
+    width: calc(100vw - 340px);
+    padding: 1rem;
+}
+
+.table-wrapper{
+  height: calc(100vh - 189px);
+  overflow-y: auto;
+}
+
+table{
+  width: 100%;
+}
+
+table thead th{
+  position: sticky;
+  top: 0px;
+  z-index: 1;
+}
+
+table thead th, table tbody td {
+    padding: 0.25rem 0.5rem;
+    border-bottom: 1px solid #dedede;
+    text-align: left;
+    font-size: 0.9rem;
+    vertical-align: middle;
+}
+
+table thead th{
+  background: #f5f5f5;
+}
